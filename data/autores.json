@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1",
+    "nombre": "GABRIEL GARCIA MARQUEZ",
+    "nacionalidad": "COLOMBIANA"
+  },
+  {
+    "id": "2",
+    "nombre": "JULIO CORTAZAR",
+    "nacionalidad": "ARGENTINA"
+  },
+  {
+    "id": "3",
+    "nombre": "JORGE LUIS BORGES",
+    "nacionalidad": "ARGENTINA"
+  },
+  {
+    "id": "4",
+    "nombre": "MIGUEL DE CERVANTES",
+    "nacionalidad": "ESPAÑOLA"
+  },
+  {
+    "id": "5",
+    "nombre": "JUAN RULFO",
+    "nacionalidad": "MEXICANA"
+  },
+  {
+    "id": "6",
+    "nombre": "EDGAR ALLAN POE",
+    "nacionalidad": "ESTADOUNIDENSE"
+  },
+  {
+    "id": "7",
+    "nombre": "ADOLFO BIOY CASARES",
+    "nacionalidad": "ARGENTINA"
+  },
+  {
+    "id": "8",
+    "nombre": "IDEA VILARINO",
+    "nacionalidad": "URUGUAYA"
+  },
+  {
+    "id": "9",
+    "nombre": "TAISIA KITAISKAIA",
+    "nacionalidad": "RUSA"
+  },
+  {
+    "id": "10",
+    "nombre": "JANE AUSTEN",
+    "nacionalidad": "INGLESA"
+  },
+  {
+    "id": "11",
+    "nombre": "LEWIS CARROLL",
+    "nacionalidad": "INGLESA"
+  },
+  {
+    "id": "12",
+    "nombre": "ISAAC ASIMOV",
+    "nacionalidad": "ESTADOUNIDENSE"
+  },
+  {
+    "id": "13",
+    "nombre": "SCOTT CUNNINGHAM",
+    "nacionalidad": "ESTADOUNIDENSE"
+  },
+  {
+    "id": "14",
+    "nombre": "DR JOSE LUIS CABOULI",
+    "nacionalidad": "ARGENTINA"
+  },
+  {
+    "id": "15",
+    "nombre": "KAKAKA",
+    "nacionalidad": "ARGENTINA"
+  },
+  {
+    "id": "16",
+    "nombre": "LALALAL",
+    "nacionalidad": "ARGEN"
+  },
+  {
+    "id": "17",
+    "nombre": "JAJAJA",
+    "nacionalidad": "LALALA"
+  },
+  {
+    "id": "18",
+    "nombre": "JUJUJUJUJ",
+    "nacionalidad": "ARGEN"
+  },
+  {
+    "id": "19",
+    "nombre": "CUCUCUC",
+    "nacionalidad": "NSNSNSN"
+  },
+  {
+    "id": "20",
+    "nombre": "LALAL",
+    "nacionalidad": "ARGEN"
+  },
+  {
+    "id": "21",
+    "nombre": "JSSJ",
+    "nacionalidad": "ARGEN"
+  }
+]

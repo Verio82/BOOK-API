@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "name": "book-api",
+  "version": "1.0.0",
+  "description": "API de Gestion de Biblioteca",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Veronica Muzzio",
+  "license": "ISC",
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}

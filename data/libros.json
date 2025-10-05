@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "titulo": "CIEN AÑOS DE SOLEDAD",
+    "autor": "GABRIEL GARCIA MARQUEZ",
+    "editorial": "EDITORIAL SUDAMERICANA",
+    "anio": "1967"
+  },
+  {
+    "id": "2",
+    "titulo": "RAYUELA",
+    "autor": "JULIO CORTAZAR",
+    "editorial": "EDITORIAL SUDAMERICANA",
+    "anio": "1963"
+  },
+  {
+    "id": "3",
+    "titulo": "EL ALEPH",
+    "autor": "JORGE LUIS BORGES",
+    "editorial": "EMECE EDITORES",
+    "anio": "1949"
+  },
+  {
+    "id": "4",
+    "titulo": "DON QUIJOTE DE LA MANCHA",
+    "autor": "MIGUEL DE CERVANTES",
+    "editorial": "FRANCISCO DE ROBLES",
+    "anio": "1605"
+  },
+  {
+    "id": "5",
+    "titulo": "PEDRO PARAMO",
+    "autor": "JUAN RULFO",
+    "editorial": "FONDO DE CULTURA ECONOMICA",
+    "anio": "1955"
+  },
+  {
+    "id": "6",
+    "titulo": "PERSUASION",
+    "autor": "JANE AUSTEN",
+    "editorial": "M EDICIONES",
+    "anio": "2022"
+  },
+  {
+    "id": "7",
+    "titulo": "BRUJAS LITERARIAS",
+    "autor": "TAISIA KITAISKAIA",
+    "editorial": "PLANETA",
+    "anio": "2018"
+  },
+  {
+    "id": "8",
+    "titulo": "ALICIA EN EL PAIS DE LAS MARAVILLAS",
+    "autor": "LEWIS CARROLL",
+    "editorial": "EDITORIAL ACME",
+    "anio": "1957"
+  },
+  {
+    "id": "9",
+    "titulo": "ENCICLOPEDIA DE LAS HIERBAS MAGICAS",
+    "autor": "SCOTT CUNNINGHAM",
+    "editorial": "GRUPAL",
+    "anio": "2008"
+  }
+]
